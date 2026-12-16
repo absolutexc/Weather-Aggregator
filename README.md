@@ -31,7 +31,9 @@
 Откройте файл data.py и вставьте ваши ключи в соответствующие переменные:
 
 WEATHER\_API\_KEY: str = "ваш ключ с сайта openweathermap.org"
+
 NEWS\_API\_KEY: str = "ваш ключ с сайта gnews.io"
+
 PHOTO\_API\_KEY: str = "ваш ключ с сайта pixafy.com"
 
 **4. Запуск программы**
